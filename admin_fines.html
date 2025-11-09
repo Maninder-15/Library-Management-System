@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fines - Admin</title>
+    <link rel="stylesheet" href="admin_style.css">
+</head>
+<body>
+
+    <header class="admin-header">
+        <div class="logo">
+            <h2>ONLINE LIBRARY MANAGEMENT SYSTEM</h2>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="admin_dashboard.html">HOME</a></li>
+                <li><a href="admin_books.html">BOOKS</a></li>
+                <li><a href="admin_students.html">STUDENT-INFORMATION</a></li>
+                <li><a href="admin_fines.html">FINES</a></li>
+                <li><a href="#">FEEDBACK</a></li>
+            </ul>
+        </nav>
+        <div class="auth-buttons">
+            <a href="index.html" class="btn-logout">LOGOUT</a>
+        </div>
+    </header>
+
+    <main>
+        <div class="table-container">
+            
+            <nav class="fine-nav">
+                <a href="#returned">RETURNED</a>
+                <a href="#expired">EXPIRED</a>
+            </nav>
+
+            <div class="fine-form">
+                <form>
+                    <input type="text" placeholder="Username">
+                    <input type="text" placeholder="BID">
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+
+            <h2>Fines & Book Status</h2>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Username</th>
+                        <th>Roll No</th>
+                        <th>BID</th>
+                        <th>Book Name</th>
+                        <th>Authors Name</th>
+                        <th>Edition</th>
+                        <th>Status</th>
+                        <th>Issue Date</th>
+                        <th>Return Date</th>
+                        <th>Fine in Rs</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>deepak123</td>
+                        <td>23</td>
+                        <td>2</td>
+                        <td>The Complete Reference C++</td>
+                        <td>Herbert Schildt</td>
+                        <td>4th</td>
+                        <td class="status-expired">EXPIRED</td>
+                        <td>2022-03-27</td>
+                        <td>2022-04-27</td>
+                        <td>110</td>
+                    </tr>
+                    <tr>
+                        <td>aman123</td>
+                        <td>2</td>
+                        <td>2</td>
+                        <td>The Complete Reference C++</td>
+                        <td>Herbert Schildt</td>
+                        <td>4th</td>
+                        <td class="status-returned">RETURNED</td>
+                        <td>2022-03-24</td>
+                        <td>2022-04-25</td>
+                        <td>130</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+</body>
+</html>

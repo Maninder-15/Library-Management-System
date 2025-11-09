@@ -1,0 +1,331 @@
+/* General Admin Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4; /* Light gray background for admin pages */
+}
+
+/* Admin Header */
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #333;
+    color: white;
+}
+
+.admin-header .logo h2 {
+    margin: 0;
+}
+
+.admin-header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.admin-header nav li {
+    margin: 0 15px;
+}
+
+.admin-header nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.admin-header nav a:hover {
+    color: #007bff;
+}
+
+.btn-logout {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 15px;
+    border: 1px solid white;
+    border-radius: 5px;
+}
+
+.btn-logout:hover {
+    background-color: white;
+    color: black;
+}
+
+/* Admin Main Content (Welcome Page) */
+.admin-main {
+    background-image: url('login.jpeg');
+    background-size: cover;
+    background-position: center;
+    height: calc(100vh - 120px); /* Adjust height for header and footer */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.welcome-container {
+    background-color: rgba(0, 0, 0, 0.75);
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.welcome-container h1 {
+    margin-top: 0;
+    font-size: 3em;
+}
+
+.welcome-container p {
+    font-size: 1.2em;
+}
+
+/* Admin Footer */
+.admin-footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Styles for future tables */
+.table-container {
+    padding: 30px;
+    margin: 30px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.table-container h2 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #333;
+}
+
+table.data-table th, table.data-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+table.data-table th {
+    background-color: #f2f2f2;
+}
+
+/* Styles for future forms */
+.form-container {
+    padding: 30px;
+    margin: 30px auto;
+    max-width: 600px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.form-container h2 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form-container .form-group {
+    margin-bottom: 15px;
+}
+
+.form-container .form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.form-container .form-group input {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.form-container .btn-submit {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.form-container .btn-submit:hover {
+    background-color: #0056b3;
+}
+
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.btn-add {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn-add:hover {
+    background-color: #218838;
+}
+
+.search-bar form {
+    display: flex;
+}
+
+.search-bar input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px 0 0 5px;
+}
+
+.search-bar button {
+    padding: 10px 15px;
+    border: none;
+    background-color: #dc3545;
+    color: white;
+    cursor: pointer;
+    border-radius: 0 5px 5px 0;
+    font-weight: bold;
+}
+
+.search-bar button:hover {
+    background-color: #c82333;
+}
+
+.form-page-bg {
+    background-image: url('https://i.imgur.com/L7M4pIE.jpeg'); /* Placeholder stacked books background */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* Make the form container on this page have a transparent background */
+#add-book-form {
+    background-color: rgba(0, 0, 0, 0.75);
+}
+
+#add-book-form h2,
+#add-book-form .form-group label {
+    color: white; /* Make labels white */
+}
+
+.student-search-bar {
+    display: flex;
+    justify-content: center; /* Center the search bar */
+    margin-bottom: 20px;
+}
+
+.student-search-bar form {
+    display: flex;
+    width: 50%;
+}
+
+.student-search-bar input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px 0 0 5px;
+}
+
+.student-search-bar button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    border-radius: 0 5px 5px 0;
+    font-weight: bold;
+}
+
+.student-search-bar button:hover {
+    background-color: #0056b3;
+}
+
+.fine-nav {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.fine-nav a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #555;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 5px;
+    border-radius: 5px;
+}
+
+.fine-nav a:hover {
+    background-color: #007bff;
+}
+
+.fine-form {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.fine-form form {
+    display: flex;
+    gap: 10px;
+}
+
+.fine-form input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.fine-form button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #28a745;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.fine-form button:hover {
+    background-color: #218838;
+}
+
+/* Status colors in table */
+.status-expired {
+    color: red;
+    font-weight: bold;
+}
+
+.status-returned {
+    color: green;
+    font-weight: bold;
+}
